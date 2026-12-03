@@ -1,13 +1,13 @@
 {
-    "job_id":  "2f5c53b6bd9f",
-    "started_at":  "2026-12-03 21:17:46",
-    "ended_at":  "2026-12-03 21:17:49",
+    "job_id":  "5180a625004a",
+    "started_at":  "2026-12-04 06:03:11",
+    "ended_at":  "2026-12-04 06:03:16",
     "status":  "success",
     "source":  "demo",
     "rows_in":  500,
     "rows_ok":  500,
     "flagged":  97,
-    "stat_time":  "2026-12-03 21:15",
-    "snapshot":  "20261203-2117.json",
+    "stat_time":  "2026-12-04 06:00",
+    "snapshot":  "20261204-0603.json",
     "error_msg":  ""
 }
