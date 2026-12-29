@@ -1,0 +1,13 @@
+{
+    "job_id":  "48c3dca9325c",
+    "started_at":  "2026-12-30 02:45:07",
+    "ended_at":  "2026-12-30 02:45:12",
+    "status":  "success",
+    "source":  "demo",
+    "rows_in":  500,
+    "rows_ok":  500,
+    "flagged":  97,
+    "stat_time":  "2026-12-30 02:45",
+    "snapshot":  "20261230-0245.json",
+    "error_msg":  ""
+}
